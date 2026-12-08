@@ -13,7 +13,7 @@ const MyFootprint = () => {
   const { username, homeData, travelData } = data?.me || [];
 
   if (loading) {
-    return <h2>LOADING...</h2>;
+    return <h2>Loading...</h2>;
   }
 
   return (
@@ -72,7 +72,8 @@ const MyFootprint = () => {
               ) : (
                 <div>
                   <h2 className="no-info-title">
-                    You haven't calculated your carbon footprint yet!
+                    It looks like you haven't calculated your carbon footprint
+                    yet.
                   </h2>
                   <div className="add-btn">
                     <Link to="/calculator">
@@ -91,7 +92,7 @@ const MyFootprint = () => {
       ) : (
         <div className="not-logged-in">
           <h2 className="no-info-title">
-            Log in to see your carbon footprint!
+            Please log in to see your carbon footprint.
           </h2>
           <Link to="/login">
             <button type="submit">Log In</button>

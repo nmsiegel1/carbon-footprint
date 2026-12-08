@@ -5,7 +5,7 @@ const Donation = () => {
     {
       title: 'Clean Air Task Force',
       description:
-        'The Clean Air Task Force (CATF) was founded in 1996 by Armond Cohen to enact federal policy that would force older coal plants in America to improve their emissions. Today, the charity is a global non-profit organization that works to safeguard against the worst impacts of climate change.',
+        'The Clean Air Task Force (CATF) was founded in 1996 by Armond Cohen to enact federal policy that would require older coal plants in America to improve their emissions. Today, the charity is a global non-profit organization that works to safeguard against the worst impacts of climate change.',
       link: 'https://www.catf.us/',
     },
     {
@@ -45,14 +45,16 @@ const Donation = () => {
         <h1 className="donation-title">
           Looking for more ways to help the environment?
         </h1>
-        <h2 className="donate">Donate to fight climate change</h2>
+        <h2 className="donate">
+          Support organizations working on climate change
+        </h2>
         <div className="donation">
           {donations.map(({ title, link, description }) => (
             <div className="donation-card" key={title}>
               <h4 className="donation-card-title">{title}</h4>
               <p>{description}</p>
               <a href={link} target="_blank" rel="noreferrer">
-                <button type="submit">Donate Now</button>
+                <button type="submit">Learn More and Donate</button>
               </a>
             </div>
           ))}

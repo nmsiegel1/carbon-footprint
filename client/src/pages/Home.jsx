@@ -25,13 +25,13 @@ const Home = () => {
         {Auth.loggedIn() ? (
           <section className="login-btn">
             <Link to="/calculator">
-              <button type="submit">Calculate Your Footprint!</button>
+              <button type="submit">Calculate Your Footprint</button>
             </Link>
           </section>
         ) : (
           <section className="login-btn">
             <Link to="/login">
-              <button type="submit">Calculate Your Footprint!</button>
+              <button type="submit">Calculate Your Footprint</button>
             </Link>
           </section>
         )}
@@ -55,19 +55,20 @@ const Home = () => {
             </p>
             <p className="home-p2">
               <strong>Calculate</strong> your footprint.{' '}
-              <strong>Make a pledge</strong> to change. <strong>Do it</strong>.
-              Mark your pledge <strong>complete</strong>.
+              <strong>Make a pledge</strong> to change.{' '}
+              <strong>Take action</strong> at your own pace. Mark your pledge{' '}
+              <strong>complete</strong>.
             </p>
             <div className="home-footer">
-              If you want to say thank you for this free service, donate to the
-              organizations who are driving real systemic progress in the fight
-              against climate change.
+              If you'd like to say thank you for this free service, please
+              consider donating to the organizations making real, systemic
+              progress on climate change.
             </div>
           </div>
         </div>
       </div>
       <div className="subtitle">
-        <h2>Does your carbon footprint beat global averages?</h2>
+        <h2>How does your carbon footprint compare to global averages?</h2>
       </div>
       <section className="chart-data">
         <div className="chart">

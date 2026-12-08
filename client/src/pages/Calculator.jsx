@@ -251,13 +251,13 @@ const Calculator = () => {
           <div className="text">
             <div className="description">
               <div className="calc-h3">
-                Fill out your individual travel and home information and click
-                Find My Footprint.
+                Please fill out your individual travel and home information,
+                then click Find My Footprint.
               </div>
               <p>
                 Default values are the averages for an adult in the United
-                States. Enter values for your personal carbon footprint, not
-                your entire household.
+                States. Please enter values for just yourself rather than your
+                entire household.
               </p>
               <p>
                 This is a simplified carbon footprint calculator using the most
@@ -795,7 +795,7 @@ const Calculator = () => {
       ) : (
         <div className="not-logged-in">
           <h2 className="no-info-title">
-            Log in to use our carbon footprint calculator!
+            Please log in to use our carbon footprint calculator.
           </h2>
           <Link to="/login">
             <button type="submit">Log In</button>

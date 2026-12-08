@@ -63,7 +63,12 @@ const Login = () => {
             onChange={handleChange}
           />
           <button type="submit">Submit</button>
-          {error && <p>Login failed</p>}
+          {error && (
+            <p>
+              Sorry, we couldn't log you in. Please check your email and
+              password and try again.
+            </p>
+          )}
         </form>
         <p>
           Don't have an account?{' '}

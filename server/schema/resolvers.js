@@ -15,7 +15,7 @@ const resolvers = {
         return userData;
       }
 
-      throw new AuthenticationError('Not logged in');
+      throw new AuthenticationError('Please log in to continue.');
     },
 
     // get all pledges
@@ -38,13 +38,17 @@ const resolvers = {
       const user = await User.findOne({ email });
 
       if (!user) {
-        throw new AuthenticationError('Incorrect credentials');
+        throw new AuthenticationError(
+          "Sorry, that email and password combination doesn't match our records."
+        );
       }
 
       const correctPw = await user.isCorrectPassword(password);
 
       if (!correctPw) {
-        throw new AuthenticationError('Incorrect credentials');
+        throw new AuthenticationError(
+          "Sorry, that email and password combination doesn't match our records."
+        );
       }
       const token = signToken(user);
       return { token, user };
@@ -73,7 +77,7 @@ const resolvers = {
         return updatedUser;
       }
 
-      throw new AuthenticationError('Not logged in');
+      throw new AuthenticationError('Please log in to continue.');
     },
 
     addHome: async (
@@ -95,7 +99,7 @@ const resolvers = {
         return updatedUser;
       }
 
-      throw new AuthenticationError('Not logged in');
+      throw new AuthenticationError('Please log in to continue.');
     },
 
     // save a pledge to a user
@@ -107,7 +111,7 @@ const resolvers = {
           { returnDocument: 'after' }
         );
       }
-      throw new AuthenticationError('Not logged in');
+      throw new AuthenticationError('Please log in to continue.');
     },
 
     // remove a pledge
@@ -122,7 +126,7 @@ const resolvers = {
         return updatedUser;
       }
 
-      throw new AuthenticationError('Not logged in');
+      throw new AuthenticationError('Please log in to continue.');
     },
   },
 };

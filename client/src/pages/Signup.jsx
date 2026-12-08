@@ -72,7 +72,13 @@ const Signup = () => {
             onChange={handleChange}
           />
           <button type="submit">Submit</button>
-          {error && <p>Sign up failed</p>}
+          {error && (
+            <p>
+              Sorry, we couldn't create your account. Please check your details
+              and try again. Passwords need at least 5 characters, and each
+              username and email can only be used once.
+            </p>
+          )}
         </form>
         <p>
           Already have an account?{' '}

@@ -93,7 +93,7 @@ const MyPledges = () => {
 
   // loading message if waiting on data
   if (loading) {
-    return <h2>LOADING...</h2>;
+    return <h2>Loading...</h2>;
   }
 
   return (
@@ -115,7 +115,7 @@ const MyPledges = () => {
           <h2 className="my-pledges-main-title">
             {myPledges.length
               ? 'My Pledges'
-              : "You haven't saved any pledges yet!"}
+              : "You haven't saved any pledges yet."}
           </h2>
           <div className="confetti-div">
             <Confetti active={active} config={config} />
@@ -178,7 +178,9 @@ const MyPledges = () => {
         </div>
       ) : (
         <div>
-          <h2 className="no-info-title">Log in to see your saved pledges!</h2>
+          <h2 className="no-info-title">
+            Please log in to see your saved pledges.
+          </h2>
           <Link to="/login">
             <button className="pledge-login-btn" type="submit">
               Log In
