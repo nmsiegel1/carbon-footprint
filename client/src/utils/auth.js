@@ -1,4 +1,4 @@
-import decode from 'jwt-decode';
+import { jwtDecode as decode } from 'jwt-decode';
 
 class AuthService {
   getProfile() {
@@ -17,7 +17,7 @@ class AuthService {
       if (decoded.exp < Date.now() / 1000) {
         return true;
       } else return false;
-    } catch (err) {
+    } catch {
       return false;
     }
   }

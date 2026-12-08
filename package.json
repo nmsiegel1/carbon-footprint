@@ -1,24 +1,30 @@
 {
   "name": "carbon-footprint",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Carbon footprint tracker (MERN stack)",
+  "main": "server/server.js",
   "scripts": {
     "start": "node server/server.js",
     "develop": "concurrently \"cd server && npm run watch\" \"cd client && npm start\"",
-    "install": "cd server && npm i && cd ../client && npm i",
+    "install": "cd server && npm i && cd ../client && npm i --include=dev",
     "seed": "cd server && npm run seed",
-    "build": "cd client && npm run build"
+    "build": "cd client && npm run build",
+    "lint": "eslint .",
+    "format": "prettier --write ."
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "dependencies": {
-    "eslint": "^8.23.0"
-  },
   "devDependencies": {
-    "concurrently": "^5.1.0",
-    "eslint-config-prettier": "^8.5.0",
-    "prettier": "^2.7.1"
+    "@eslint/js": "^10.0.1",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  },
+  "engines": {
+    "node": ">=22.13.0"
   }
 }

@@ -1,4 +1,3 @@
-import React from 'react';
 import {
   Chart as ChartJS,
   CategoryScale,
@@ -32,11 +31,7 @@ export const data = {
   datasets: [
     {
       label: 'Carbon Emissions in Metric Tons',
-      data: [
-        7712770573, 10667887453, 644310352, 1030775384, 1577136041, 1326043539,
-        994160327,
-      ],
-
+      data: [14.24, 7.41, 7.69, 8.51, 10.81, 0.99, 2.31],
       backgroundColor: [
         'rgba(162, 213, 159, 1)',
         'rgba(98, 187, 160, 1)',
@@ -69,7 +64,7 @@ export const data = {
   ],
 };
 
-const MeanCountryAnnual = () => {
+const MeanCountry = () => {
   return (
     <div style={{ position: 'relative', height: '40vh', width: '40vw' }}>
       <Bar
@@ -81,13 +76,13 @@ const MeanCountryAnnual = () => {
           responsive: true,
           plugins: {
             legend: {
-              display: false
-            }
-          }
+              display: false,
+            },
+          },
         }}
       ></Bar>
     </div>
   );
 };
 
-export default MeanCountryAnnual;
+export default MeanCountry;

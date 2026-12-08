@@ -1,6 +1,6 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Icon } from '@iconify/react';
-import { useQuery, useMutation } from '@apollo/client';
+import { useQuery, useMutation } from '@apollo/client/react';
 import Confetti from 'react-dom-confetti';
 import { Link } from 'react-router-dom';
 
@@ -71,7 +71,7 @@ const MyPledges = () => {
           query: QUERY_ME,
           data: { me: { ...me, pledgeData: [...me.pledgeData] } },
         });
-      } catch (e) {
+      } catch {
         console.warn('Pledge deleted by user!');
       }
     },
@@ -102,12 +102,12 @@ const MyPledges = () => {
         myPledges.length >= 13
           ? 'my-pledges-main tall'
           : myPledges.length >= 10
-          ? 'my-pledges-main medium'
-          : myPledges.length >= 7
-          ? 'my-pledges-main small'
-          : myPledges.length >= 4
-          ? 'my-pledges-main xsmall'
-          : 'my-pledges-main original'
+            ? 'my-pledges-main medium'
+            : myPledges.length >= 7
+              ? 'my-pledges-main small'
+              : myPledges.length >= 4
+                ? 'my-pledges-main xsmall'
+                : 'my-pledges-main original'
       }
     >
       {Auth.loggedIn() ? (

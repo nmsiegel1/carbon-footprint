@@ -38,7 +38,7 @@ in the root of the application to install the dependencies locally.
 
 ## Links
 - [GitHub Repo](https://github.com/nmsiegel1/carbon-footprint)
-- [Deployed Application](https://carbon-footsteps.herokuapp.com/)
+- [Deployed Application](https://carbon-footprint-2-26679c49665c.herokuapp.com/)
 
 ## Usage
 The following are screenshots of the deployed site:
@@ -63,9 +63,9 @@ My Pledges Page (with Selected Pledges):
 
 The application has the React app in the client directory, which contains the public directory, the src directory, the .gitignore file, and the package.json file. The public directory contains the index.html file, where the root div (from index.js in the root of src) is rendered, along with the React icons/logos, the manifest.json, and robots.txt. The src directory contains the components directory, the pages directory, the utils directory, App.js (where all of the components are rendered), App.css (the main style sheet), and index.js (for rendering App). The components directory contains directories for each component that contains an index.js for rendering each. The pages directory contains the assets directory and the JS files for each page component (routed in App.js). The assets directory contains the css and images directories. The css directory contains the styling sheets for each page. The images directory contains the background images and the README images. The utils directory contains the JS files for authorization with JWTs, the localStorage functions, the mutations, and the queries.
 
-The application accesses the database via the server directory, which contains the config, models, schemas, and utils directories along with the .gitignore, the package.json, and server.js files. The server file details how the application will access the back-end server and instantiates Express and Apollo. The config directory has connection.js, which details how the MongoDB database is accessed, and the seeds.js file to seed mock data. The models directory has the Mongoose schemas (User, Travel, Home, and Pledge) and the index.js file to export them. The schema directory has the typeDefs and resolvers files along with an index.js file to export them. The utils directory contains the auth.js file for authorization on the backend with JWTs. The root of the application contains the .eslintignore, the .eslintrc.json, the .gitignore, the .prettierignore, the .prettierrc.json, the package.json, and the README files.
+The application accesses the database via the server directory, which contains the config, models, schemas, and utils directories along with the .gitignore, the package.json, and server.js files. The server file details how the application will access the back-end server and instantiates Express and Apollo. The config directory has connection.js, which details how the MongoDB database is accessed, and the seeds.js file to seed mock data. The models directory has the Mongoose schemas (User, Travel, Home, and Pledge) and the index.js file to export them. The schema directory has the typeDefs and resolvers files along with an index.js file to export them. The utils directory contains the auth.js file for authorization on the backend with JWTs. The root of the application contains the eslint.config.mjs, the .gitignore, the .prettierignore, the .prettierrc.json, the package.json, and the README files.
 
-If necessary a user can create a .env file and add their JWT secret so that their info will not be shared to the public.
+The server needs a JWT secret to sign login tokens. Copy server/.env.example to server/.env and set SECRET to a long random string (the example file shows a command that generates one). The deployed site must have a SECRET environment variable set as well. The .env file is gitignored, so the secret is never committed.
 
 The entire app is run in the terminal with the concurrent server in the root directory by typing
 ````````````````
