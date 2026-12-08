@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import './assets/css/signup_login.css';
-import { useMutation } from '@apollo/client';
+import { useMutation } from '@apollo/client/react';
 import { ADD_USER } from '../utils/mutations';
 import { Link } from 'react-router-dom';
 import Auth from '../utils/auth';

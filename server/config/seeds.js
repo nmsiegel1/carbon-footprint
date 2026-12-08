@@ -1,10 +1,11 @@
+require('./env');
 const db = require('./connection');
 const { User, Pledge } = require('../models');
 
 db.once('open', async () => {
   await Pledge.deleteMany();
 
-  const pledge = await Pledge.insertMany([
+  await Pledge.insertMany([
     {
       action: 'Purchase Electric Vehicle',
       description:

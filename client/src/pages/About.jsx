@@ -1,36 +1,40 @@
-import React from 'react';
 import './assets/css/about.css';
 import { Icon } from '@iconify/react';
+import NinaImg from './assets/images/Nina.jfif';
+import GilinaImg from './assets/images/Gilina.JPG';
+import DanielImg from './assets/images/Daniel.jfif';
+import MtendeImg from './assets/images/Mtende.jfif';
+import AmandaImg from './assets/images/Amanda.jpg';
 
 const About = () => {
   const team = [
     {
       name: 'Nina Siegel',
-      src: require('./assets/images/Nina.jfif'),
+      src: NinaImg,
       email: 'siegel.nina.m@gmail.com',
       href: 'https://github.com/nmsiegel1',
     },
     {
       name: 'Gilina McBride',
-      src: require('./assets/images/Gilina.JPG'),
+      src: GilinaImg,
       email: 'gilinamcbride@gmail.com',
       href: 'https://github.com/gilinamcbride',
     },
     {
       name: 'Daniel Conlon',
-      src: require('./assets/images/Daniel.jfif'),
+      src: DanielImg,
       email: 'danielcconlon@gmail.com',
       href: 'https://github.com/DanielCConlon',
     },
     {
       name: 'Mtende Roll',
-      src: require('./assets/images/Mtende.jfif'),
+      src: MtendeImg,
       email: 'rollmtende@gmail.com',
       href: 'https://github.com/MtendeRoll',
     },
     {
       name: 'Amanda Klenk',
-      src: require('./assets/images/Amanda.jpg'),
+      src: AmandaImg,
       email: 'amandamklenk@gmail.com',
       href: 'https://github.com/amklenk',
     },

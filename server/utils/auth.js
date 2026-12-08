@@ -1,9 +1,23 @@
 const jwt = require('jsonwebtoken');
+const { GraphQLError } = require('graphql');
 
-const secret = 'process.env.SECRET';
+// replaces apollo-server-express's AuthenticationError, which Apollo Server 4+ removed
+class AuthenticationError extends GraphQLError {
+  constructor(message) {
+    super(message, { extensions: { code: 'UNAUTHENTICATED' } });
+  }
+}
+
+const secret = process.env.SECRET;
+if (!secret) {
+  throw new Error(
+    'SECRET is not set. Add it to server/.env (see server/.env.example) or to your host’s environment variables.'
+  );
+}
 const expiration = '2h';
 
 module.exports = {
+  AuthenticationError,
   signToken: function ({ username, email, _id }) {
     const payload = { username, email, _id };
 

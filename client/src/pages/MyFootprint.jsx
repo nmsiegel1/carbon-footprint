@@ -1,10 +1,9 @@
-import React from 'react';
 import { Link } from 'react-router-dom';
 import Pledges from '../components/Pledges';
 import { Graph } from '../components/Graph';
 import { addCommas } from '../utils/helpers.js';
 import './assets/css/footprint.css';
-import { useQuery } from '@apollo/client';
+import { useQuery } from '@apollo/client/react';
 import { QUERY_ME } from '../utils/queries';
 import Auth from '../utils/auth';
 

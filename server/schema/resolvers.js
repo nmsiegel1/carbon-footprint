@@ -1,6 +1,5 @@
 const { User, Pledge } = require('../models');
-const { AuthenticationError } = require('apollo-server-express');
-const { signToken } = require('../utils/auth');
+const { AuthenticationError, signToken } = require('../utils/auth');
 
 const resolvers = {
   Query: {
@@ -68,7 +67,7 @@ const resolvers = {
               },
             },
           },
-          { new: true }
+          { returnDocument: 'after' }
         ).populate('travelData');
 
         return updatedUser;
@@ -90,7 +89,7 @@ const resolvers = {
               homeData: { waterEmissions, electricityEmissions, heatEmissions },
             },
           },
-          { new: true }
+          { returnDocument: 'after' }
         ).populate('homeData');
 
         return updatedUser;
@@ -105,7 +104,7 @@ const resolvers = {
         return await User.findByIdAndUpdate(
           context.user._id,
           { $addToSet: args },
-          { new: true }
+          { returnDocument: 'after' }
         );
       }
       throw new AuthenticationError('Not logged in');
@@ -117,7 +116,7 @@ const resolvers = {
         let updatedUser = await User.findByIdAndUpdate(
           { _id: context.user._id },
           { $pull: args },
-          { new: true }
+          { returnDocument: 'after' }
         );
 
         return updatedUser;
