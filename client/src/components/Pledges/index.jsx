@@ -56,11 +56,11 @@ const Pledges = () => {
 
   return (
     <div className="pledge-main">
-      <h2>Take action to reduce your carbon footprint!</h2>
+      <h2>Small steps you can take to reduce your carbon footprint</h2>
       <p className="pledge-info">
-        Make pledges to commit to reducing your carbon footprint. View your
-        pledges in the My Pledges section and mark them complete when you
-        complete that task.
+        Whenever you're ready, make a pledge to reduce your carbon footprint.
+        You can view your pledges in the My Pledges section and mark each one
+        complete once you've finished it.
       </p>
       <div className="pledge-data">
         {pledges.map((pledge) => (

@@ -9,7 +9,7 @@ function Footer() {
           <img
             className="footer-logo"
             src={Logo}
-            alt="logo of a foot oultine with the earth inside it"
+            alt="logo of a foot outline with the earth inside it"
           ></img>
           <div>
             <h3 className="footer-info-menu">
@@ -29,7 +29,7 @@ function Footer() {
                 </a>
               </li>
               <li>
-                <a href="/donation">Fight Climate Change</a>
+                <a href="/donation">Support Climate Action</a>
               </li>
             </ul>
           </div>

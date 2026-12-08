@@ -26,7 +26,7 @@ export const data = {
     'Japan',
     'Russia',
     'Continent of Africa',
-    'Conitnent of South America',
+    'Continent of South America',
   ],
   datasets: [
     {

@@ -72,9 +72,9 @@ const About = () => {
             completed pledges.
           </p>
           <p>
-            Contact any member of the team if you have questions about Carbon
-            Footsteps and check out our individual GitHub repositories to see
-            more of our work.
+            Please feel free to contact any member of the team if you have
+            questions about Carbon Footsteps. You're also welcome to visit our
+            individual GitHub repositories to see more of our work.
           </p>
         </div>
       </div>

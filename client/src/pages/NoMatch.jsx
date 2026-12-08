@@ -1,7 +1,7 @@
 const NoMatch = () => {
   return (
     <div className="no-match">
-      <p>Oops, we couldn't find that page.</p>
+      <p>Sorry, we couldn't find that page.</p>
     </div>
   );
 };
