@@ -17,7 +17,7 @@ import {
 const MyPledges = () => {
   // get data from Me query
   const { data, loading } = useQuery(QUERY_ME);
-  const myPledges = data?.me.pledgeData || [];
+  const myPledges = data?.me?.pledgeData || [];
 
   // state for recording completed pledge ids to change button text
   const [completedPledgeIds, setCompletedPledgeIds] = useState(

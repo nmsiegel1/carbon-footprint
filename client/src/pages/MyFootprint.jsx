@@ -10,7 +10,7 @@ import Auth from '../utils/auth';
 const MyFootprint = () => {
   const { data, loading } = useQuery(QUERY_ME);
 
-  const { username, homeData, travelData } = data?.me || [];
+  const { username, homeData = [], travelData = [] } = data?.me || {};
 
   if (loading) {
     return <h2>Loading...</h2>;
